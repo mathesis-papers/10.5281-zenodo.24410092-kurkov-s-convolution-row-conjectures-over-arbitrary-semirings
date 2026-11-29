@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "kurkov-a340991-convolution-row-recursion",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/kurkov-a340991-convolution-row-recursion",
-  "site_url": "https://papers.trureturing.org/kurkov-a340991-convolution-row-recursion/",
   "doi": "10.5281/zenodo.24410093",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/kurkov-a340991-convolution-row-recursion",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/kurkov-a340991-convolution-row-recursion/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "kurkov-a340991-convolution-row-recursion"
 }
